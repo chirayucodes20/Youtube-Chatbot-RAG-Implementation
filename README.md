@@ -1,4 +1,4 @@
-# TubeRAG 🎥
+# Youtube-Chatbot-RAG-Implementation🎥
 
 ### Chat with YouTube Videos Using Retrieval-Augmented Generation (RAG)
 
