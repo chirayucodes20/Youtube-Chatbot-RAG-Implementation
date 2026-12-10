@@ -1,8 +1,7 @@
 # Youtube-Chatbot-RAG-Implementation🎥
 
 ### Chat with YouTube Videos Using Retrieval-Augmented Generation (RAG)
-
-TubeRAG is a YouTube Video Question Answering system that allows users to interact with YouTube video content through natural language questions. It uses Retrieval-Augmented Generation (RAG) to retrieve relevant information from video transcripts and generate context-aware answers using Large Language Models.
+Youtube-Chatbot-RAG-Implementation is a YouTube Video Question Answering system that allows users to interact with YouTube video content through natural language questions. It uses Retrieval-Augmented Generation (RAG) to retrieve relevant information from video transcripts and generate context-aware answers using Large Language Models.
 
 Instead of watching an entire video to find specific information, users can simply provide a YouTube video ID and ask questions about its content.
 
