@@ -1,0 +1,73 @@
+IMPROVEMENTS / FUTURE SCOPE
+
+This file contains possible improvements to the basic YouTube RAG
+implementation. These are planned ideas, not features currently
+implemented.
+
+1.  UI-Based Enhancements
+
+    -   Build a simple user interface to enter a YouTube video link and
+        ask questions.
+
+2.  Evaluation
+
+    -   Ragas: Evaluate the quality of retrieval and generated answers.
+    -   LangSmith: Trace, monitor, and debug the LangChain pipeline.
+
+3.  Indexing
+
+    -   Document Ingestion: Improve how transcript data is collected and
+        prepared.
+    -   Text Splitting: Experiment with chunk sizes and overlap for
+        better retrieval.
+    -   Vector Store: Explore vector-store configuration and indexing
+        improvements.
+
+4.  Retrieval
+
+    a.  Pre-Retrieval
+        -   Query Rewriting using an LLM: Rewrite user questions to
+            improve search.
+        -   Multi-Query Generation: Generate multiple search queries
+            from one question.
+        -   Domain-Aware Routing: Route questions to the appropriate
+            retrieval source.
+    b.  During Retrieval
+        -   MMR: Retrieve diverse and relevant transcript chunks.
+        -   Hybrid Retrieval: Combine semantic search with keyword-based
+            search.
+        -   Reranking: Reorder retrieved chunks by relevance to the
+            question.
+    c.  Post-Retrieval
+        -   Contextual Compression: Remove less relevant information
+            from retrieved chunks.
+
+5.  Augmentation
+
+    -   Prompt Templating: Improve and organize prompts for different
+        tasks.
+    -   Answer Grounding: Encourage answers to stay supported by
+        transcript context.
+    -   Context Window Optimization: Use the available context
+        efficiently.
+
+6.  Generation
+
+    -   Answer with Citation: Include references to the relevant
+        transcript sections.
+    -   Guardrails: Add checks to keep responses relevant and reduce
+        unsupported answers.
+
+7.  System Design
+
+    -   Multimodal: Explore using video-related information beyond text
+        transcripts.
+    -   Agentic: Explore agent-based workflows for deciding when and how
+        to retrieve information.
+    -   Memory-Based: Add memory to support follow-up questions and
+        conversational context.
+
+NOTE
+
+The items above are ideas for future development. They should be marked
+as completed only after they have been implemented and tested.
